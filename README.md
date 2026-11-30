@@ -32,3 +32,7 @@ O que a migração faz:
 A integração prevista com a agenda privada está em [SPEC_HARMONIZE.md](SPEC_HARMONIZE.md).
 
 Não publique nem dê push a partir daqui até a Erika e o Gilson autorizarem.
+
+## Publicação
+
+A página pública fica em https://gilsonbolivar-maker.github.io/Agendamento-Harmonize/.
